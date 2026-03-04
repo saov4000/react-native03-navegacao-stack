@@ -1,5 +1,7 @@
 Navegação no React Native
 
+npx create-expo-app meu-app --template blank
+
 1) Na pasta do projeto: npm install @react-navigation/native
 2) npx expo install react-native-screens react-native-safe-area-context
 3) npm install @react-navigation/stack
