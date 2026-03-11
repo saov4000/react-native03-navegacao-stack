@@ -7,7 +7,7 @@ npx create-expo-app meu-app --template blank
 3) npm install @react-navigation/stack
 3) criar a pasta src
 4) em src crie as pastas screens e routes 
-5) em screens crie os arquivos Home.tsx, Gallery.tsx, HomeStyles.tsx, Gallery.tsx
+5) em screens crie os arquivos Home.tsx, Gallery.tsx, HomeStyles.tsx, GalleryStyle.tsx
 4) criar dentro de routes - StackRoutes.tsx
 5) código do StackRoutes.tsx
 import {Home} from '../screens/Home';
